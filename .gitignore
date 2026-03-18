@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+ENV/
+myenv/
+
+# Project specific
+trained_model/          # Trained model files (large, not needed in repo)
+predictions.db          # SQLite database (contains user data)
+*.csv                   # Dataset (may be large, can be excluded or added with Git LFS)
+data/                   # If you don't want to upload the CSV
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
